@@ -175,6 +175,7 @@ host-suffix, antigravity.google.com, proxy
 host-suffix, antigravity-unleash.goog, proxy
 host-suffix, stitch.withgoogle.com, proxy
 host-suffix, gemma.ai, proxy
+host-suffix, g.ai, proxy
 
 # xai | xAI（Grok）
 host-suffix, grok.com, proxy
@@ -1390,6 +1391,7 @@ host-suffix, googlevideo.com, proxy
 host-suffix, wide-youtube.l.google.com, proxy
 host-suffix, withyoutube.com, proxy
 host-suffix, youtu.be, proxy
+host-suffix, youtube-3rd-party.com, proxy
 host-suffix, youtube-nocookie.com, proxy
 host-suffix, youtube-ui.l.google.com, proxy
 host-suffix, youtube.ae, proxy
@@ -6242,7 +6244,6 @@ host-suffix, fxcm-chinese.com, proxy
 host-suffix, fxnetworks.com, proxy
 host-suffix, g-area.org, proxy
 host-suffix, g-queen.com, proxy
-host-suffix, g.ai, proxy
 host-suffix, g0v.social, proxy
 host-suffix, g6hentai.com, proxy
 host-suffix, worldvpn.net, proxy
@@ -14481,7 +14482,6 @@ host-suffix, 116cd.com, direct
 host-suffix, 116cd.net, direct
 host-suffix, anxia.com, direct
 host-suffix, sq.cc, direct
-host-suffix, alicloudccp.com, direct
 host-suffix, alipan.com, direct
 host-suffix, aliyundrive.cloud, direct
 host-suffix, aliyundrive.com, direct
@@ -14923,6 +14923,7 @@ host, status.alibabacloud.com, direct
 host-suffix, alibabadns.com, direct
 host-suffix, alicdn.com, direct
 host-suffix, alicloudapi.com, direct
+host-suffix, alicloudccp.com, direct
 host-suffix, alidayu.com, direct
 host-suffix, alidns.com, direct
 host-suffix, aligfwaf.com, direct
@@ -17593,7 +17594,6 @@ host-suffix, 8264.com, direct
 host-suffix, 84399.com, direct
 host-suffix, 885.com, direct
 host-suffix, 8m2.net, direct
-host-suffix, 900.la, direct
 host-suffix, 900cha.com, direct
 host-suffix, 917.com, direct
 host-suffix, 91danji.com, direct

@@ -1237,7 +1237,7 @@
   "native_rules": 18565,
   "no_resolve_removed": 884,
   "remote_rules": 18545,
-  "removed_exact_duplicates": 991,
+  "removed_exact_duplicates": 994,
   "removed_native_duplicates": 0,
   "routing_cases": [
     {
