@@ -1234,9 +1234,9 @@
     }
   ],
   "local_rules": 20,
-  "native_rules": 18565,
+  "native_rules": 18569,
   "no_resolve_removed": 884,
-  "remote_rules": 18545,
+  "remote_rules": 18549,
   "removed_exact_duplicates": 994,
   "removed_native_duplicates": 0,
   "routing_cases": [
@@ -4014,7 +4014,7 @@
       "policy": "PROXY"
     }
   ],
-  "rules": 18565,
+  "rules": 18569,
   "telegram_ip_cases": 14,
   "user_agent_priority_changes": 0,
   "voice_ip_cases": 859

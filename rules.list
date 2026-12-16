@@ -81,6 +81,7 @@ host-suffix, oaistatsig.com, proxy
 host-suffix, oaiusercontent.com, proxy
 host-suffix, openai.com, proxy
 host-suffix, openai.org, proxy
+host-suffix, openaifoundation.org, proxy
 host-suffix, openaimerge.com, proxy
 host-suffix, searchgpt.com, proxy
 host-suffix, sora.com, proxy
@@ -10642,6 +10643,7 @@ host-suffix, jinglingbiaozhu.com, direct
 host-suffix, gitee.com, direct
 host-suffix, gitee.io, direct
 host-suffix, giteeusercontent.com, direct
+host-suffix, moark.com, direct
 host-suffix, oschina.net, direct
 host-suffix, pgyer.com, direct
 host-suffix, tracup.com, direct
@@ -14302,6 +14304,7 @@ host-suffix, happyshrimp.cn, direct
 host-suffix, sleeplesshorizon.cn, direct
 host-suffix, yiyan.baidu.com, direct
 host-suffix, dumate.cn, direct
+host-suffix, appmiaoda.com, direct
 host-suffix, miaoda.cn, direct
 host-suffix, mcpworld.com, direct
 host-suffix, tiangong.cn, direct
@@ -14337,6 +14340,7 @@ host-suffix, faxingbao.com, direct
 host-suffix, kechuangai.com, direct
 host-suffix, kling-ai.com, direct
 host-suffix, klingai.com, direct
+host-suffix, tabbit.com, direct
 host-suffix, meta.law, direct
 host-suffix, metaso.cn, direct
 host-suffix, xiezuocat.com, direct
