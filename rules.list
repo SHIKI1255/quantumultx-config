@@ -2479,6 +2479,7 @@ host-suffix, applemusicfestival.com, direct
 host-suffix, musickit.net, direct
 host-suffix, wwwapplemusic.com, direct
 host-suffix, music.apple.com, direct
+host, amp-api-edge.media.apple.com, direct
 host, amp-api-edge.music.apple.com, direct
 host, amp-api.music.apple.com, direct
 host, js-cdn.music.apple.com, direct
@@ -3252,6 +3253,7 @@ host, pd.itunes.apple.com, direct
 host, play.itunes.apple.com, direct
 host, podcasts.itunes.apple.com, direct
 host, radio.itunes.apple.com, direct
+host, sandbox.itunes.apple.com, direct
 host, se-edge.itunes.apple.com, direct
 host, se2.itunes.apple.com, direct
 host, search.itunes.apple.com, direct
