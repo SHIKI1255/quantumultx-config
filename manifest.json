@@ -1235,15 +1235,15 @@
     }
   ],
   "local_rules": 20,
-  "native_rules": 18572,
+  "native_rules": 18609,
   "no_resolve_removed": 884,
   "public_files_sha256": {
     "quantumultx.conf": "1424b5c313db47e4d9aca6cd3fa56b0c327d98172527d93099ce46782601219b",
     "rewrite.list": "c7ea734dd2d32d043e606bff60acc3bf3497cb116a22fbeb8c00a378d71c3e27",
-    "rules.list": "08306816f3196d931c601c369b87f9bab2d1af166787ba2f8a59b78ccaebe8ad"
+    "rules.list": "591e7d310847f02f68fa43addb8cdbfbcf43c9857d934e748f985ef14cc9052f"
   },
-  "remote_rules": 18552,
-  "removed_exact_duplicates": 994,
+  "remote_rules": 18589,
+  "removed_exact_duplicates": 995,
   "removed_native_duplicates": 0,
   "routing_cases": [
     {
@@ -4020,9 +4020,9 @@
       "policy": "PROXY"
     }
   ],
-  "rules": 18572,
+  "rules": 18609,
   "schema_version": 2,
-  "shared_version": "b46b2083cb078e235b757c667cfababbc2be57cab18fbbbf577e597556a3e662",
+  "shared_version": "52eeea4c69938a2bd90a1dfc0fb8cdf227770c646825e069adbb0bc2de3a9a1b",
   "source_files_sha256": {
     "config/base.conf": "25dfbcbef03aa2bdebafbeab760436f4721a31b3ee42a2460c4d022380ed80b4",
     "config/shared.json": "bfda71b310e83788c179b5b375c4c74c82c9787842db557e75e9df5531bf352a",
