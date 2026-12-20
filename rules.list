@@ -14321,6 +14321,8 @@ host-suffix, trae.com.cn, direct
 host-suffix, trae.guru, direct
 host-suffix, yoma.cn, direct
 host-suffix, miaibox.com, direct
+host-suffix, mimo.mi.com, direct
+host-suffix, mimo.xiaomi.com, direct
 host-suffix, xiaoaiassist.com, direct
 host-suffix, xiaomimimo.com, direct
 host-suffix, liblib.art, direct
@@ -14340,10 +14342,11 @@ host-suffix, aorizon.cn, direct
 host-suffix, happyhorse.cn, direct
 host-suffix, happyshrimp.cn, direct
 host-suffix, sleeplesshorizon.cn, direct
-host-suffix, yiyan.baidu.com, direct
+host-suffix, wenxin.baidu.com, direct
 host-suffix, dumate.cn, direct
 host-suffix, appmiaoda.com, direct
 host-suffix, miaoda.cn, direct
+host-suffix, faxingbao.com, direct
 host-suffix, mcpworld.com, direct
 host-suffix, tiangong.cn, direct
 host-suffix, bigmodel.cn, direct
@@ -14364,6 +14367,7 @@ host-suffix, codebuddy.cn, direct
 host-suffix, workbuddy.cn, direct
 host-suffix, workbuddy.host, direct
 host-suffix, hunyuan.tencent.com, direct
+host-suffix, marvis.qq.com, direct
 host-suffix, yuanbao.tencent.com, direct
 host-suffix, yuanqi.tencent.com, direct
 host-suffix, baichuan-ai.com, direct
@@ -14374,7 +14378,6 @@ host-suffix, n.cn, direct
 host-suffix, namiso.com, direct
 host, ai.zhaomi.cn, direct
 host-suffix, miaoyanai.com, direct
-host-suffix, faxingbao.com, direct
 host-suffix, kechuangai.com, direct
 host-suffix, kling-ai.com, direct
 host-suffix, klingai.com, direct
@@ -14404,6 +14407,10 @@ host-suffix, favonis.cloud, direct
 host-suffix, favonis.com, direct
 host-suffix, favonis.space, direct
 host-suffix, ai-indeed.com, direct
+host-suffix, stepfun.com, direct
+host-suffix, hivoice.cn, direct
+host-suffix, unisound.com, direct
+host-suffix, yunzhisheng.cn, direct
 host-suffix, asklink.com, direct
 host-suffix, easytier.cn, direct
 host-suffix, feihengip.com, direct
