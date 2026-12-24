@@ -1235,15 +1235,15 @@
     }
   ],
   "local_rules": 20,
-  "native_rules": 18616,
+  "native_rules": 18622,
   "no_resolve_removed": 884,
   "public_files_sha256": {
     "quantumultx.conf": "1424b5c313db47e4d9aca6cd3fa56b0c327d98172527d93099ce46782601219b",
     "rewrite.list": "c7ea734dd2d32d043e606bff60acc3bf3497cb116a22fbeb8c00a378d71c3e27",
-    "rules.list": "0993bde2f20bca4824a71253eb8acf78d1f62d96def1215bee8a659ae57c61ea"
+    "rules.list": "bb90d6fbc9a47887bd455c1768a4677163abb518b7d80b3746fb84b260ff4b9a"
   },
-  "remote_rules": 18596,
-  "removed_exact_duplicates": 995,
+  "remote_rules": 18602,
+  "removed_exact_duplicates": 999,
   "removed_native_duplicates": 0,
   "routing_cases": [
     {
@@ -2045,7 +2045,7 @@
     {
       "actual": {
         "policy": "PROXY",
-        "rule": "DOMAIN-SUFFIX,generativelanguage.googleapis.com,PROXY",
+        "rule": "DOMAIN,generativelanguage.googleapis.com,PROXY",
         "source": "gemini"
       },
       "input": {
@@ -2057,7 +2057,7 @@
     {
       "actual": {
         "policy": "PROXY",
-        "rule": "DOMAIN,ai.google.dev,PROXY",
+        "rule": "DOMAIN-SUFFIX,ai.google.dev,PROXY",
         "source": "gemini"
       },
       "input": {
@@ -4020,9 +4020,9 @@
       "policy": "PROXY"
     }
   ],
-  "rules": 18616,
+  "rules": 18622,
   "schema_version": 2,
-  "shared_version": "dd3d92068ede13779e62677beb99e43172a4e73edb072715370c2a1f37a7f7ec",
+  "shared_version": "6eece0924e9853f221166a8671023f4338c166f2792c5e34b788fdedf0baefd8",
   "source_files_sha256": {
     "config/base.conf": "25dfbcbef03aa2bdebafbeab760436f4721a31b3ee42a2460c4d022380ed80b4",
     "config/shared.json": "bfda71b310e83788c179b5b375c4c74c82c9787842db557e75e9df5531bf352a",

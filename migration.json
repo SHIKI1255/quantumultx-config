@@ -1234,10 +1234,10 @@
     }
   ],
   "local_rules": 20,
-  "native_rules": 18616,
+  "native_rules": 18622,
   "no_resolve_removed": 884,
-  "remote_rules": 18596,
-  "removed_exact_duplicates": 995,
+  "remote_rules": 18602,
+  "removed_exact_duplicates": 999,
   "removed_native_duplicates": 0,
   "routing_cases": [
     {
@@ -2039,7 +2039,7 @@
     {
       "actual": {
         "policy": "PROXY",
-        "rule": "DOMAIN-SUFFIX,generativelanguage.googleapis.com,PROXY",
+        "rule": "DOMAIN,generativelanguage.googleapis.com,PROXY",
         "source": "gemini"
       },
       "input": {
@@ -2051,7 +2051,7 @@
     {
       "actual": {
         "policy": "PROXY",
-        "rule": "DOMAIN,ai.google.dev,PROXY",
+        "rule": "DOMAIN-SUFFIX,ai.google.dev,PROXY",
         "source": "gemini"
       },
       "input": {
@@ -4014,7 +4014,7 @@
       "policy": "PROXY"
     }
   ],
-  "rules": 18616,
+  "rules": 18622,
   "telegram_ip_cases": 14,
   "user_agent_priority_changes": 0,
   "voice_ip_cases": 859
