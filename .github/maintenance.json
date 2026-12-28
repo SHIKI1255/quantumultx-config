@@ -1,10 +1,10 @@
 {
-  "checked_at_utc": "2026-11-27T19:51:11Z",
+  "checked_at_utc": "2026-12-28T02:43:50Z",
   "note": "Maintenance activity only; failed validation never authorizes a release.",
   "publication_result": "success",
-  "published_release_commit": "f6a15e7eb4c7e0b384df30efc3daaf26ba26ed8f",
-  "run_url": "https://github.com/SHIKI1255/quantumultx-config/actions/runs/46059475019",
+  "published_release_commit": "caf1d32300bd054cdf8c35ac29bde0451eea73e5",
+  "run_url": "https://github.com/SHIKI1255/quantumultx-config/actions/runs/52211486117",
   "schema_version": 1,
-  "source_commit": "f5a335ff4021b783d3a68778fac52183b9f1824f",
+  "source_commit": "b4b9e608b30b9dae13b31f018b0e83bf85ae0b88",
   "validation_result": "success"
 }
