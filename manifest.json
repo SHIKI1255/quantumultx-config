@@ -3896,7 +3896,7 @@
   ],
   "rules": 18835,
   "schema_version": 2,
-  "shared_version": "fafe472309822d785fdcaf53dbd05470c1533778a670b0e3bc5fd6a72b684d48",
+  "shared_version": "9ada566c6f1985e3fa2ccfe2a0cbebf5ade66e12fad17bbee43b245dac2b1291",
   "source_files_sha256": {
     "config/base.conf": "25dfbcbef03aa2bdebafbeab760436f4721a31b3ee42a2460c4d022380ed80b4",
     "config/shared.json": "bfda71b310e83788c179b5b375c4c74c82c9787842db557e75e9df5531bf352a",
